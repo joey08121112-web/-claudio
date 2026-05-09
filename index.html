@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claudio AI Radio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <div class="device-frame">
+      
+      <!-- Top Header -->
+      <header class="app-header">
+        <div class="header-left">
+          <div class="avatar-container">
+            <img src="https://ui-avatars.com/api/?name=C&background=333&color=fff&rounded=true&size=32" alt="Claudio" class="avatar">
+          </div>
+          <div class="status-info">
+            <h1 class="app-title">Claudio</h1>
+            <div class="speaking-status">
+              <span class="status-dot"></span>
+              <span class="status-text">Speaking...</span>
+            </div>
+          </div>
+        </div>
+        <div class="header-right">
+          <span class="global-time">0:11</span>
+        </div>
+      </header>
+
+      <!-- Background Waveform -->
+      <div class="bg-waveform">
+        <!-- We will generate bars dynamically with JS or CSS -->
+      </div>
+
+      <!-- Main Content Card -->
+      <main class="content-card">
+        <div class="card-header">
+          <h2 class="track-title">Monday Night Exhale</h2>
+          <p class="track-artist">If — Bread</p>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill"></div>
+            <div class="progress-thumb"></div>
+          </div>
+          <div class="progress-times">
+            <span>2:27</span>
+            <span>3:27</span>
+          </div>
+        </div>
+
+        <!-- Transcript Area -->
+        <div class="transcript-area" id="transcript-area">
+          
+          <div class="transcript-block past">
+            <div class="transcript-meta">Claudio • 0:05</div>
+            <p class="transcript-text">Back in 1971, David Gates picked up a nylon-string guitar and let every line end in a whisper</p>
+          </div>
+
+          <div class="transcript-block current">
+            <div class="transcript-meta">Claudio • 0:11</div>
+            <p class="transcript-text"><span class="highlight">you'll</span> feel yourself lift off the ground a little.</p>
+          </div>
+
+          <div class="transcript-block future">
+            <div class="transcript-meta">Claudio • 0:14</div>
+            <p class="transcript-text">This one's called If.</p>
+          </div>
+          
+          <div class="transcript-block future">
+            <div class="transcript-meta">Claudio • 0:15</div>
+            <p class="transcript-text">After a long day with Claude Code, just breathe.</p>
+          </div>
+
+        </div>
+
+        <!-- Bottom Controls -->
+        <div class="bottom-controls">
+          <span class="control-time">0:11</span>
+          <div class="mini-waveform" id="mini-waveform">
+            <!-- Bars generated via JS -->
+          </div>
+          <button class="play-pause-btn" aria-label="Pause">
+            <div class="pause-icon"></div>
+          </button>
+        </div>
+      </main>
+
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
